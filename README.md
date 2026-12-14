@@ -30,6 +30,7 @@
 - [2021 大事记](./notes/2021notes.md)
 - [2022 大事记](./notes/2022notes.md)
 - [2023 大事记](./notes/2023notes.md)
+- [2025 大事记](./notes/2025notes.md)
 
 ## 相关教程
 
